@@ -47,6 +47,16 @@
 
 ## Output:
 
+<img width="1920" height="812" alt="image" src="https://github.com/user-attachments/assets/863a6d05-33f2-4b44-aa98-fd0d3ae43f58" />
+
+<img width="1921" height="1201" alt="image" src="https://github.com/user-attachments/assets/d9b51604-457d-4734-a8f2-3de9d8d33fc9" />
+
+
+<img width="1921" height="1201" alt="image" src="https://github.com/user-attachments/assets/29ce3ecd-9aad-4fcc-b9ca-e93af5271859" />
+
+
+
+
 ### Name:
 ### Register Number:
 
